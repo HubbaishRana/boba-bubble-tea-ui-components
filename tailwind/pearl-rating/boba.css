@@ -1,0 +1,19 @@
+/*! Boba · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./boba.css";
+ * The pack colours become Tailwind colours (bg-boba-accent, text-boba-ink, border-boba-accent/40 ...),
+ * and changing them here recolours every Boba component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'boba-accent': 'var(--boba-accent)', 'boba-ink': 'var(--boba-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-boba-accent: #9000ff;
+  --color-boba-ink: #ffffff;
+}
+
+@layer base {
+  :root {
+    --boba-accent: var(--color-boba-accent);
+    --boba-ink: var(--color-boba-ink);
+  }
+}

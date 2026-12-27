@@ -1,7 +1,7 @@
 /*!
  * Pearl Stepper · Motionmart · Boba pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A quantity input that is a cup of milk tea. Plus drops a tapioca pearl in: it falls, splashes through the
  * surface, sinks slowly through the tea and settles on the pile, nudging the others. Minus draws the pearl nearest

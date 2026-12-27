@@ -1,4 +1,4 @@
-/*! Pearl Rating · Motionmart · Boba pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Pearl Rating · Motionmart · Boba pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPearlRating, type PearlRating as Api, type PearlRatingOptions } from './pearl-rating';
 

@@ -1,7 +1,7 @@
 /*!
  * Flavour Picker · Motionmart · Boba pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A colour picker set out as a row of bubble teas, each poured in layers: milk floating on the flavour, pearls
  * underneath. Choose one and it is lifted, a straw drops in, and the milk swirls down into the tea until the cup is

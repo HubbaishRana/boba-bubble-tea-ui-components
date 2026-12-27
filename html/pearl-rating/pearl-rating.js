@@ -1,7 +1,7 @@
 /*!
  * Pearl Rating · Motionmart · Boba pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A 1-5 rating where every point is a tapioca pearl sucked up the straw: choose 4 and four pearls are pulled out
  * of the pile one after another, shoot up the straw and stack under the mouth, held there with a column of tea;

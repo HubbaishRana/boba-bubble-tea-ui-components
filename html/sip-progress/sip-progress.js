@@ -1,7 +1,7 @@
 /*!
  * Sip Progress · Motionmart · Boba pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A progress indicator that is a cup of milk tea being drunk. As the value rises the tea runs up the straw, the
  * level drops, the pearls tumble toward the tip and every eighth of the way one is pulled up the straw. Back to

@@ -1,7 +1,7 @@
 /*!
  * Shaker Loader · Motionmart · Boba pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A loading indicator that is a clear tea shaker being worked: it is tossed and rattled, the pearls fly about inside
  * (simulated in the shaker's own frame, so they feel every jerk), the tea sloshes against the walls and turns to

@@ -1,7 +1,7 @@
 /*!
  * Sweetness Slider · Motionmart · Boba pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A stepped slider for sugar level (0, 25, 50, 75, 100%) whose thumb is a big tapioca pearl that rolls along a
  * groove filled with syrup. Beside it the cup answers: syrup pools at the bottom, swirls up through the milk tea in

@@ -1,4 +1,4 @@
-/*! Shaker Loader · Motionmart · Boba pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Shaker Loader · Motionmart · Boba pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createShakerLoader, type ShakerLoader as Api, type ShakerLoaderOptions } from './shaker-loader';
 

@@ -1,4 +1,4 @@
-/*! Pearl Stepper · Motionmart · Boba pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Pearl Stepper · Motionmart · Boba pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPearlStepper, type PearlStepper as Api, type PearlStepperOptions } from './pearl-stepper';
 
